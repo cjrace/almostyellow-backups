@@ -1684,6 +1684,23 @@
         "updatedAt": {
           "__timestamp": "2026-12-18T00:31:18.450Z"
         }
+      },
+      "tTVowmjchvjf2fDrfGRA": {
+        "abv": 46,
+        "age": 0,
+        "countryRegion": "Scotland - Islay",
+        "createdAt": {
+          "__timestamp": "2026-12-23T00:10:55.853Z"
+        },
+        "distillery": "Elements of Islay",
+        "grain": "Blended malt",
+        "name": "Cask Edit - Elements of Islay",
+        "notes": "Peaty and raw nose. Palate is much the same, maybe some light fruits, but not the smoothest.",
+        "price": 2,
+        "rating": 3,
+        "updatedAt": {
+          "__timestamp": "2026-12-23T00:10:55.853Z"
+        }
       }
     },
     "films": {
