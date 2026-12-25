@@ -1022,6 +1022,23 @@
           "__timestamp": "2025-01-04T23:27:48.446Z"
         }
       },
+      "9avVtCughI4xy5C5Qpy9": {
+        "abv": 48,
+        "age": 8,
+        "countryRegion": "Scotland - Islay",
+        "createdAt": {
+          "__timestamp": "2026-12-24T21:25:44.595Z"
+        },
+        "distillery": "Lagavulin",
+        "grain": "Single malt",
+        "name": "Lagavulin 8 Year Old",
+        "notes": "Strong Islay peat nose. Palate has the same incredible peat and finish as you'd expect from lagavulin, just slightly raw. Catch it on the wrong day and the youthfulness can make it like rocket fuel.",
+        "price": 2,
+        "rating": 4,
+        "updatedAt": {
+          "__timestamp": "2026-12-24T21:25:44.595Z"
+        }
+      },
       "9ecf3833-f595-4321-bb59-d5a6b5c69aa0": {
         "abv": 43,
         "age": 14,
@@ -1105,6 +1122,23 @@
         "rating": 4,
         "updatedAt": {
           "__timestamp": "2026-12-08T22:51:28.566Z"
+        }
+      },
+      "QW4uy1IKt4ZLHMXsaxrT": {
+        "abv": 46,
+        "age": 0,
+        "countryRegion": "Scotland - Island",
+        "createdAt": {
+          "__timestamp": "2026-12-25T00:41:05.063Z"
+        },
+        "distillery": "Torabhaig",
+        "grain": "Single malt",
+        "name": "Torabhaig Allt Gleann - The Legacy Series",
+        "notes": "Fragrant woody nose. Palate is reasonably smooth, some peat there and a fair bit of wood, hints of floral or heatheryness.",
+        "price": 2,
+        "rating": 4,
+        "updatedAt": {
+          "__timestamp": "2026-12-25T00:41:05.063Z"
         }
       },
       "RwzIy9TlmaVCWskbXf9E": {
@@ -1600,6 +1634,23 @@
           "__timestamp": "2025-01-04T19:33:20.190Z"
         }
       },
+      "ffhT9MQNhkQe7VO1bZNq": {
+        "abv": 46.8,
+        "age": 0,
+        "countryRegion": "Scotland - Island",
+        "createdAt": {
+          "__timestamp": "2026-12-24T23:41:47.388Z"
+        },
+        "distillery": "Douglas Laing",
+        "grain": "Blended malt",
+        "name": "Rock Island Blended Malt",
+        "notes": "Definitely maritime, some peat. Palate starts strong, lots of salinity but then there's a bitterness to it that sadly just ruins it slightly for me. Can still drink it, but not my favourite.",
+        "price": 1,
+        "rating": 3,
+        "updatedAt": {
+          "__timestamp": "2026-12-24T23:41:47.388Z"
+        }
+      },
       "hRulDAOhlMSaXxHydUZl": {
         "abv": 48.3,
         "age": 14,
@@ -1717,6 +1768,23 @@
         "rating": 3,
         "updatedAt": {
           "__timestamp": "2026-12-23T00:10:55.853Z"
+        }
+      },
+      "zxa8OKNAPpNGeUcxeScz": {
+        "abv": 46,
+        "age": 0,
+        "countryRegion": "Scotland - Mixed",
+        "createdAt": {
+          "__timestamp": "2026-12-24T21:43:05.503Z"
+        },
+        "distillery": "Caisteal Chamuis",
+        "grain": "Blended malt",
+        "name": "Caisteal Chamuis Blended Malt",
+        "notes": "Hint of sweet with peat on the nose, almost floral. Palate is initially gentle before harshness arrives with a peat, then a subtle lingering dark smoke on top.",
+        "price": 2,
+        "rating": 3,
+        "updatedAt": {
+          "__timestamp": "2026-12-24T21:43:05.503Z"
         }
       }
     },
