@@ -1158,6 +1158,23 @@
           "__timestamp": "2026-12-25T00:41:05.063Z"
         }
       },
+      "RhJejfVxO7kg4mx07eZg": {
+        "abv": 46,
+        "age": 14,
+        "countryRegion": "Scotland - Highland",
+        "createdAt": {
+          "__timestamp": "2026-12-30T01:13:42.175Z"
+        },
+        "distillery": "Clynelish",
+        "grain": "Single malt",
+        "name": "Clynelish 14 Year Old",
+        "notes": "Lightly fruity wood through the nose and palate. Bit of spice and slightly too much bitterness around the edges. Otherwise passable.",
+        "price": 2,
+        "rating": 3,
+        "updatedAt": {
+          "__timestamp": "2026-12-30T01:13:42.175Z"
+        }
+      },
       "RwzIy9TlmaVCWskbXf9E": {
         "abv": 46,
         "age": 0,
