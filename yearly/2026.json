@@ -1141,6 +1141,23 @@
           "__timestamp": "2026-12-26T22:40:24.351Z"
         }
       },
+      "QCcO3wF06RiFAy0hk2d6": {
+        "abv": 47.3,
+        "age": 0,
+        "countryRegion": "England",
+        "createdAt": {
+          "__timestamp": "2026-12-30T21:30:05.033Z"
+        },
+        "distillery": "Filey Bay",
+        "grain": "Single malt",
+        "name": "Filey Bay Moscatel Sherry Cask",
+        "notes": "Sherry on the nose. A mix of warming spice, wood, and then fruits in the body and palate before finishing with hints of honey.",
+        "price": 2,
+        "rating": 4,
+        "updatedAt": {
+          "__timestamp": "2026-12-30T22:13:06.693Z"
+        }
+      },
       "QW4uy1IKt4ZLHMXsaxrT": {
         "abv": 46,
         "age": 0,
