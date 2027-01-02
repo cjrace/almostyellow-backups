@@ -1515,6 +1515,23 @@
           "__timestamp": "2025-12-22T23:21:21.638Z"
         }
       },
+      "cfLjoEtCOn7gRmPAvYwL": {
+        "abv": 43,
+        "age": 15,
+        "countryRegion": "Scotland - Highland",
+        "createdAt": {
+          "__timestamp": "2027-01-01T19:48:33.807Z"
+        },
+        "distillery": "Dalwhinnie",
+        "grain": "Single malt",
+        "name": "Dalwhinnie 15 Year Old",
+        "notes": "Light honeyed nose, hint of apple. Malty, honey palate with just a gentle touch of spice and wood to finish. Very easy drinking.",
+        "price": 2,
+        "rating": 4,
+        "updatedAt": {
+          "__timestamp": "2027-01-01T19:48:33.807Z"
+        }
+      },
       "d4865de8-18d7-4998-a6d4-0222424c8b95": {
         "abv": 46,
         "age": 14,
